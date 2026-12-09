@@ -16,6 +16,13 @@
 # ───────────────────────────────────────────────────────────────────
 
 selected:
+  - title: "Multivector field symmetries, conserved charges, and Noether's theorem"
+    authors: "Manuel de León, Marco D. Maceda, Jordi Gaset, Rubén Izquierdo-López"
+    venue: "Preprint"
+    year: 2026
+    arxiv: "2612.13290"
+    doi: ""
+
   - title: "Extended Hamiltonian formalism for multicontact field theories"
     authors: "Manuel de León, Rubén Izquierdo-López, Xavier Rivas, Narciso Román-Roy, Annamaria Villanova"
     venue: "Preprint"
